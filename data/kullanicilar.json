@@ -1,0 +1,8 @@
+[
+    {
+        "id": "kul_demo_01",
+        "kullanici_adi": "admin",
+        "ad_soyad": "Demo Yönetici",
+        "parola_hash": "$2y$12$SnuDCKKbxDaTJSHS6awRG.WTyJrkdRbLYlKmFlMdPts6bpkrhX736"
+    }
+]

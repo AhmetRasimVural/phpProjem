@@ -1,0 +1,68 @@
+[
+    {
+        "id": "urn_1001a1b2c3d4",
+        "ad": "Kablosuz Mekanik Klavye",
+        "kategori": "Elektronik",
+        "fiyat": 1850,
+        "stok": 14,
+        "durum": "Aktif",
+        "aciklama": "Türkçe Q dizilim, RGB aydınlatmalı, Bluetooth ve USB-C bağlantılı.",
+        "olusturma_tarihi": "2026-12-01 10:15:00",
+        "guncelleme_tarihi": "2026-12-01 10:15:00"
+    },
+    {
+        "id": "urn_1002e5f6a7b8",
+        "ad": "Ergonomik Dikey Fare",
+        "kategori": "Elektronik",
+        "fiyat": 749.9,
+        "stok": 4,
+        "durum": "Aktif",
+        "aciklama": "Bilek destekli, 2400 DPI, sessiz tıklama özellikli.",
+        "olusturma_tarihi": "2026-12-02 14:30:00",
+        "guncelleme_tarihi": "2026-12-02 14:30:00"
+    },
+    {
+        "id": "urn_1003c9d0e1f2",
+        "ad": "A4 Fotokopi Kağıdı (500'lü)",
+        "kategori": "Kırtasiye",
+        "fiyat": 165.5,
+        "stok": 42,
+        "durum": "Aktif",
+        "aciklama": "80 gr/m² yüksek beyazlık, lazer ve mürekkep püskürtmeli yazıcılara uygun.",
+        "olusturma_tarihi": "2026-12-03 09:00:00",
+        "guncelleme_tarihi": "2026-12-03 09:00:00"
+    },
+    {
+        "id": "urn_1004a3b4c5d6",
+        "ad": "Ayarlanabilir Laptop Standı",
+        "kategori": "Ofis",
+        "fiyat": 520,
+        "stok": 0,
+        "durum": "Tükendi",
+        "aciklama": "Alüminyum gövde, 6 kademeli yükseklik ayarı, katlanabilir.",
+        "olusturma_tarihi": "2026-12-04 16:45:00",
+        "guncelleme_tarihi": "2026-12-05 11:20:00"
+    },
+    {
+        "id": "urn_1005e7f8a9b0",
+        "ad": "Çelik Termos 500 ml",
+        "kategori": "Ev & Yaşam",
+        "fiyat": 430,
+        "stok": 19,
+        "durum": "Aktif",
+        "aciklama": "Çift duvarlı vakum yalıtımlı, 12 saat sıcak / 24 saat soğuk tutma.",
+        "olusturma_tarihi": "2026-12-05 13:10:00",
+        "guncelleme_tarihi": "2026-12-05 13:10:00"
+    },
+    {
+        "id": "urn_1006c1d2e3f4",
+        "ad": "Masaüstü Düzenleyici Set",
+        "kategori": "Ofis",
+        "fiyat": 295,
+        "stok": 3,
+        "durum": "Pasif",
+        "aciklama": "Metal file kalemlik, notluk ve evrak tepsisi — sezon sonu satışa kapalı.",
+        "olusturma_tarihi": "2026-12-06 11:00:00",
+        "guncelleme_tarihi": "2026-12-06 11:00:00"
+    }
+]

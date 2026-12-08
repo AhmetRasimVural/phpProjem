@@ -1,0 +1,14 @@
+# Gizli yapilandirma dosyalari
+.env
+.env.*
+
+# Gecici yazma dosyalari
+data/*.tmp
+
+# Isletim sistemi ve editor dosyalari
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
